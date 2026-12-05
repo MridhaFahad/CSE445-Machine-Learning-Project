@@ -1,0 +1,61 @@
+﻿Model,Tuning Method,Accuracy,Precision,Recall,F1-score
+BERT,Manual Tuning,91.83,91.88,91.83,91.74
+BERT,RandomizedCV,98.8,98.8,98.8,98.8
+BERT,GridSearchCV,98.77,98.77,98.77,98.77
+BERT,SMBO/SKOPT,98.3,98.3,98.3,98.3
+BERT,Optuna,98.8,98.8,98.8,98.8
+BERT,Hyperopt,98.77,98.77,98.77,98.77
+RoBERTa,Manual Tuning,80.67,81.14,80.67,79.7
+RoBERTa,RandomizedCV,96.87,96.86,96.87,96.86
+RoBERTa,GridSearchCV,96.9,96.9,96.9,96.89
+RoBERTa,SMBO/SKOPT,95.9,95.89,95.9,95.89
+RoBERTa,Optuna,96.87,96.86,96.87,96.86
+RoBERTa,Hyperopt,96.87,96.86,96.87,96.86
+DeBERTa,Manual Tuning,94.07,94.05,94.07,94.04
+DeBERTa,RandomizedCV,98.57,98.57,98.57,98.57
+DeBERTa,GridSearchCV,98.6,98.6,98.6,98.6
+DeBERTa,SMBO/SKOPT,97.93,97.94,97.93,97.93
+DeBERTa,Optuna,98.6,98.6,98.6,98.6
+DeBERTa,Hyperopt,98.6,98.6,98.6,98.6
+TF-IDF + Logistic Regression,Manual Tuning,96.8,96.83,96.8,96.78
+TF-IDF + Logistic Regression,RandomizedCV,98.43,98.45,98.43,98.44
+TF-IDF + Logistic Regression,GridSearchCV,98.43,98.45,98.43,98.44
+TF-IDF + Logistic Regression,SMBO/SKOPT,98.1,98.1,98.1,98.1
+TF-IDF + Logistic Regression,Optuna,97.37,97.37,97.37,97.36
+TF-IDF + Logistic Regression,Hyperopt,98.43,98.45,98.43,98.44
+TF-IDF + SVM,Manual Tuning,96.57,96.59,96.57,96.55
+TF-IDF + SVM,RandomizedCV,99.13,99.13,99.13,99.13
+TF-IDF + SVM,GridSearchCV,99.13,99.13,99.13,99.13
+TF-IDF + SVM,SMBO/SKOPT,99.17,99.17,99.17,99.17
+TF-IDF + SVM,Optuna,98.33,98.33,98.33,98.33
+TF-IDF + SVM,Hyperopt,98.6,98.61,98.6,98.6
+FastText + Random Forest,Manual Tuning,76.0,75.65,76.0,75.74
+FastText + Random Forest,RandomizedCV,76.2,75.87,76.2,75.96
+FastText + Random Forest,GridSearchCV,76.9,76.48,76.9,76.47
+FastText + Random Forest,SMBO/SKOPT,76.4,76.01,76.4,76.08
+FastText + Random Forest,Optuna,76.2,75.89,76.2,75.98
+FastText + Random Forest,Hyperopt,76.2,75.87,76.2,75.96
+SBERT + Logistic Regression,Manual Tuning,93.7,93.68,93.7,93.69
+SBERT + Logistic Regression,RandomizedCV,96.87,96.87,96.87,96.86
+SBERT + Logistic Regression,GridSearchCV,96.87,96.87,96.87,96.86
+SBERT + Logistic Regression,SMBO/SKOPT,96.1,96.1,96.1,96.09
+SBERT + Logistic Regression,Optuna,96.87,96.87,96.87,96.86
+SBERT + Logistic Regression,Hyperopt,96.93,96.94,96.93,96.92
+SBERT + Random Forest,Manual Tuning,97.27,97.27,97.27,97.26
+SBERT + Random Forest,RandomizedCV,97.23,97.24,97.23,97.23
+SBERT + Random Forest,GridSearchCV,97.23,97.24,97.23,97.23
+SBERT + Random Forest,SMBO/SKOPT,97.07,97.07,97.07,97.06
+SBERT + Random Forest,Optuna,97.23,97.24,97.23,97.23
+SBERT + Random Forest,Hyperopt,97.23,97.24,97.23,97.23
+SBERT + XGBoost,Manual Tuning,93.77,93.91,93.77,93.69
+SBERT + XGBoost,RandomizedCV,97.63,97.63,97.63,97.63
+SBERT + XGBoost,GridSearchCV,97.63,97.63,97.63,97.63
+SBERT + XGBoost,SMBO/SKOPT,97.93,97.93,97.93,97.93
+SBERT + XGBoost,Optuna,97.63,97.63,97.63,97.63
+SBERT + XGBoost,Hyperopt,97.57,97.57,97.57,97.56
+SBERT + SVM,Manual Tuning,94.63,94.64,94.63,94.64
+SBERT + SVM,RandomizedCV,98.57,98.57,98.57,98.57
+SBERT + SVM,GridSearchCV,98.57,98.57,98.57,98.57
+SBERT + SVM,SMBO/SKOPT,97.07,97.07,97.07,97.06
+SBERT + SVM,Optuna,98.57,98.57,98.57,98.57
+SBERT + SVM,Hyperopt,97.77,97.76,97.77,97.76

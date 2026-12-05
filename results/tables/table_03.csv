@@ -1,0 +1,86 @@
+﻿Model,Method,CV Accuracy,Test Accuracy,Test Precision,Test Recall,Test F1,Best Params
+AdaBoost,RandomizedSearchCV,93.49%,92.57%,92.77%,92.57%,92.61%,"{'model__learning_rate': np.float64(0.7663082680255848), 'model__n_estimators': 63}"
+AdaBoost,GridSearchCV,94.43%,93.13%,93.37%,93.13%,93.18%,"{'model__learning_rate': 1.0, 'model__n_estimators': 200}"
+AdaBoost,Hyperopt,94.41%,93.13%,93.37%,93.13%,93.18%,"{'model__learning_rate': 0.9795541696904905, 'model__n_estimators': 186}"
+AdaBoost,BayesSearchCV,94.43%,93.13%,93.37%,93.13%,93.18%,"OrderedDict({'model__learning_rate': 1.0, 'model__n_estimators': 200})"
+AdaBoost,Optuna,94.10%,92.70%,92.88%,92.70%,92.74%,"{'model__n_estimators': 114, 'model__learning_rate': 0.880764865662122}"
+Bagging Classifier,RandomizedSearchCV,96.30%,95.07%,95.37%,95.07%,95.11%,"{'model__max_features': np.float64(0.831261142176991), 'model__max_samples': np.float64(0.6558555380447055), 'model__n_estimators': 183}"
+Bagging Classifier,GridSearchCV,96.33%,95.37%,95.72%,95.37%,95.41%,"{'model__max_features': 0.75, 'model__max_samples': 0.5, 'model__n_estimators': 100}"
+Bagging Classifier,Hyperopt,96.36%,94.97%,95.26%,94.97%,95.01%,"{'model__max_features': 0.7962267066629037, 'model__max_samples': 0.6061085584966677, 'model__n_estimators': 111}"
+Bagging Classifier,BayesSearchCV,96.47%,95.27%,95.62%,95.27%,95.31%,"OrderedDict({'model__max_features': 0.8739181459566044, 'model__max_samples': 0.5, 'model__n_estimators': 200})"
+Bagging Classifier,Optuna,96.41%,94.87%,95.15%,94.87%,94.91%,"{'model__n_estimators': 88, 'model__max_samples': 0.563338531106114, 'model__max_features': 0.8821529764609631}"
+CatBoost,RandomizedSearchCV,96.76%,95.67%,96.11%,95.67%,95.71%,"{'model__depth': 8, 'model__iterations': 120, 'model__learning_rate': np.float64(0.040333543290320795)}"
+CatBoost,GridSearchCV,96.76%,95.67%,96.11%,95.67%,95.71%,"{'model__depth': 6, 'model__iterations': 100, 'model__learning_rate': 0.1}"
+CatBoost,Hyperopt,96.76%,95.67%,96.11%,95.67%,95.71%,"{'model__depth': 8, 'model__iterations': 122, 'model__learning_rate': 0.03964652976080893}"
+CatBoost,BayesSearchCV,96.76%,95.67%,96.11%,95.67%,95.71%,"OrderedDict({'model__depth': 9, 'model__iterations': 100, 'model__learning_rate': 0.03})"
+CatBoost,Optuna,96.76%,95.67%,96.11%,95.67%,95.71%,"{'model__depth': 8, 'model__iterations': 136, 'model__learning_rate': 0.0574543844198275}"
+Decision Tree,RandomizedSearchCV,96.36%,95.03%,95.32%,95.03%,95.07%,"{'model__max_depth': 10, 'model__min_samples_split': 2}"
+Decision Tree,GridSearchCV,96.36%,95.03%,95.32%,95.03%,95.07%,"{'model__max_depth': 10, 'model__min_samples_split': 2}"
+Decision Tree,Hyperopt,96.36%,95.03%,95.32%,95.03%,95.07%,"{'model__max_depth': 10, 'model__min_samples_split': 2}"
+Decision Tree,BayesSearchCV,96.60%,95.57%,96.02%,95.57%,95.61%,"OrderedDict({'model__max_depth': 8, 'model__min_samples_split': 2})"
+Decision Tree,Optuna,96.60%,95.57%,96.02%,95.57%,95.61%,"{'model__max_depth': 8, 'model__min_samples_split': 4}"
+Extra Trees,RandomizedSearchCV,95.49%,94.43%,94.64%,94.43%,94.47%,"{'model__max_depth': 20, 'model__min_samples_split': 8, 'model__n_estimators': 174}"
+Extra Trees,GridSearchCV,95.51%,94.70%,94.94%,94.70%,94.74%,"{'model__max_depth': None, 'model__min_samples_split': 10, 'model__n_estimators': 100}"
+Extra Trees,Hyperopt,95.53%,94.63%,94.88%,94.63%,94.67%,"{'model__max_depth': None, 'model__min_samples_split': 10, 'model__n_estimators': 228}"
+Extra Trees,BayesSearchCV,95.47%,94.77%,95.02%,94.77%,94.81%,"OrderedDict({'model__max_depth': 20, 'model__min_samples_split': 10, 'model__n_estimators': 296})"
+Extra Trees,Optuna,95.54%,94.70%,94.94%,94.70%,94.74%,"{'model__n_estimators': 287, 'model__max_depth': None, 'model__min_samples_split': 10}"
+Gradient Boosting,RandomizedSearchCV,96.73%,95.53%,96.01%,95.53%,95.58%,"{'model__learning_rate': np.float64(0.05143828405076928), 'model__max_depth': 3, 'model__n_estimators': 195}"
+Gradient Boosting,GridSearchCV,96.73%,95.53%,96.01%,95.53%,95.58%,"{'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__n_estimators': 100}"
+Gradient Boosting,Hyperopt,96.73%,95.57%,96.03%,95.57%,95.61%,"{'model__learning_rate': 0.08319557832346616, 'model__max_depth': 3, 'model__n_estimators': 140}"
+Gradient Boosting,BayesSearchCV,96.70%,95.63%,96.09%,95.63%,95.68%,"OrderedDict({'model__learning_rate': 0.10970919052074331, 'model__max_depth': 3, 'model__n_estimators': 129})"
+Gradient Boosting,Optuna,96.70%,95.63%,96.09%,95.63%,95.68%,"{'model__n_estimators': 98, 'model__learning_rate': 0.12614620063608828, 'model__max_depth': 3}"
+HistGradientBoosting,RandomizedSearchCV,96.59%,95.53%,95.97%,95.53%,95.58%,"{'model__l2_regularization': np.float64(0.0005809926352311599), 'model__learning_rate': np.float64(0.05235145147260313), 'model__max_iter': 162, 'model__max_leaf_nodes': 25}"
+HistGradientBoosting,GridSearchCV,96.69%,95.63%,96.09%,95.63%,95.68%,"{'model__l2_regularization': 0, 'model__learning_rate': 0.03, 'model__max_iter': 200, 'model__max_leaf_nodes': 15}"
+HistGradientBoosting,Hyperopt,96.69%,95.60%,96.06%,95.60%,95.65%,"{'model__l2_regularization': 6.8488484537625895, 'model__learning_rate': 0.046624150663552646, 'model__max_iter': 196, 'model__max_leaf_nodes': 15}"
+HistGradientBoosting,BayesSearchCV,96.67%,95.57%,96.02%,95.57%,95.61%,"OrderedDict({'model__l2_regularization': 10.0, 'model__learning_rate': 0.03, 'model__max_iter': 354, 'model__max_leaf_nodes': 28})"
+HistGradientBoosting,Optuna,96.69%,95.60%,96.06%,95.60%,95.65%,"{'model__max_iter': 105, 'model__learning_rate': 0.09463032696420817, 'model__max_leaf_nodes': 15, 'model__l2_regularization': 7.319678599145692}"
+KNN,RandomizedSearchCV,93.77%,92.83%,93.33%,92.83%,92.91%,"{'model__n_neighbors': 9, 'model__p': 1, 'model__weights': 'uniform'}"
+KNN,GridSearchCV,93.63%,92.47%,92.85%,92.47%,92.53%,"{'model__n_neighbors': 5, 'model__p': 1, 'model__weights': 'uniform'}"
+KNN,Hyperopt,93.71%,92.07%,92.27%,92.07%,92.12%,"{'model__n_neighbors': 10, 'model__p': 1, 'model__weights': 'distance'}"
+KNN,BayesSearchCV,93.71%,92.07%,92.27%,92.07%,92.12%,"OrderedDict({'model__n_neighbors': 10, 'model__p': 1, 'model__weights': 'distance'})"
+KNN,Optuna,93.71%,92.07%,92.27%,92.07%,92.12%,"{'model__n_neighbors': 10, 'model__weights': 'distance', 'model__p': 1}"
+LightGBM,RandomizedSearchCV,96.69%,95.63%,96.09%,95.63%,95.68%,"{'model__learning_rate': np.float64(0.04239036542066), 'model__n_estimators': 101, 'model__num_leaves': 20}"
+LightGBM,GridSearchCV,96.70%,95.63%,96.09%,95.63%,95.68%,"{'model__learning_rate': 0.03, 'model__n_estimators': 200, 'model__num_leaves': 15}"
+LightGBM,Hyperopt,96.67%,95.67%,96.11%,95.67%,95.71%,"{'model__learning_rate': 0.04991101073187849, 'model__n_estimators': 112, 'model__num_leaves': 17}"
+LightGBM,BayesSearchCV,96.70%,95.63%,96.09%,95.63%,95.68%,"OrderedDict({'model__learning_rate': 0.03, 'model__n_estimators': 212, 'model__num_leaves': 15})"
+LightGBM,Optuna,96.69%,95.63%,96.09%,95.63%,95.68%,"{'model__n_estimators': 132, 'model__learning_rate': 0.03587372397030966, 'model__num_leaves': 15}"
+Logistic Regression,RandomizedSearchCV,94.24%,92.80%,93.00%,92.80%,92.85%,{'model__C': np.float64(2.481040974867813)}
+Logistic Regression,GridSearchCV,94.19%,92.87%,93.07%,92.87%,92.91%,{'model__C': 10}
+Logistic Regression,Hyperopt,94.23%,92.83%,93.04%,92.83%,92.88%,{'model__C': 6.256254093231768}
+Logistic Regression,BayesSearchCV,94.24%,92.80%,93.00%,92.80%,92.85%,OrderedDict({'model__C': 2.0190077953066177})
+Logistic Regression,Optuna,94.24%,92.80%,93.00%,92.80%,92.85%,{'model__C': 2.481040974867813}
+Naive Bayes,RandomizedSearchCV,83.39%,82.43%,88.11%,82.43%,82.73%,{'model__var_smoothing': np.float64(3.148911647956852e-10)}
+Naive Bayes,GridSearchCV,83.39%,82.43%,88.11%,82.43%,82.73%,{'model__var_smoothing': 1e-11}
+Naive Bayes,Hyperopt,83.39%,82.43%,88.11%,82.43%,82.73%,{'model__var_smoothing': 1.797304371233187e-08}
+Naive Bayes,BayesSearchCV,83.39%,82.43%,88.11%,82.43%,82.73%,OrderedDict({'model__var_smoothing': 4.3693399475103194e-10})
+Naive Bayes,Optuna,83.39%,82.43%,88.11%,82.43%,82.73%,{'model__var_smoothing': 3.148911647956852e-10}
+Random Forest,RandomizedSearchCV,96.59%,95.47%,95.88%,95.47%,95.51%,"{'model__max_depth': 20, 'model__min_samples_split': 9, 'model__n_estimators': 288}"
+Random Forest,GridSearchCV,96.56%,95.50%,95.93%,95.50%,95.55%,"{'model__max_depth': 10, 'model__min_samples_split': 5, 'model__n_estimators': 300}"
+Random Forest,Hyperopt,96.57%,95.43%,95.84%,95.43%,95.48%,"{'model__max_depth': 20, 'model__min_samples_split': 8, 'model__n_estimators': 189}"
+Random Forest,BayesSearchCV,96.63%,95.50%,95.92%,95.50%,95.54%,"OrderedDict({'model__max_depth': 12, 'model__min_samples_split': 2, 'model__n_estimators': 299})"
+Random Forest,Optuna,96.60%,95.50%,95.92%,95.50%,95.54%,"{'model__n_estimators': 227, 'model__max_depth': 11, 'model__min_samples_split': 3}"
+Ridge Classifier,RandomizedSearchCV,93.89%,92.70%,92.92%,92.70%,92.75%,{'model__alpha': np.float64(0.0745934328572655)}
+Ridge Classifier,GridSearchCV,93.89%,92.70%,92.92%,92.70%,92.75%,{'model__alpha': 0.001}
+Ridge Classifier,Hyperopt,93.89%,92.70%,92.92%,92.70%,92.75%,{'model__alpha': 0.03177655220576631}
+Ridge Classifier,BayesSearchCV,93.89%,92.70%,92.92%,92.70%,92.75%,OrderedDict({'model__alpha': 0.11233621690895233})
+Ridge Classifier,Optuna,93.89%,92.70%,92.92%,92.70%,92.75%,{'model__alpha': 0.0745934328572655}
+SVM,RandomizedSearchCV,96.37%,95.37%,95.75%,95.37%,95.41%,"{'model__C': np.float64(72.86653737491046), 'model__gamma': 'auto', 'model__kernel': 'rbf'}"
+SVM,GridSearchCV,96.37%,95.40%,95.80%,95.40%,95.44%,"{'model__C': 100, 'model__gamma': 'auto', 'model__kernel': 'rbf'}"
+SVM,Hyperopt,96.40%,95.40%,95.79%,95.40%,95.44%,"{'model__C': 85.94236261959537, 'model__gamma': 'auto', 'model__kernel': 'rbf'}"
+SVM,BayesSearchCV,96.37%,95.40%,95.80%,95.40%,95.44%,"OrderedDict({'model__C': 100.0, 'model__gamma': 'auto', 'model__kernel': 'rbf'})"
+SVM,Optuna,96.41%,95.43%,95.83%,95.43%,95.48%,"{'model__C': 87.40009981791576, 'model__kernel': 'rbf', 'model__gamma': 'auto'}"
+Stacking Classifier,RandomizedSearchCV,95.59%,93.63%,93.71%,93.63%,93.66%,"{'model__final_estimator__C': np.float64(0.3975977214318097), 'model__rf__n_estimators': 64}"
+Stacking Classifier,GridSearchCV,95.61%,93.70%,93.79%,93.70%,93.72%,"{'model__final_estimator__C': 0.1, 'model__rf__n_estimators': 50}"
+Stacking Classifier,Hyperopt,95.59%,93.47%,93.53%,93.47%,93.49%,"{'model__final_estimator__C': 0.7389146265402624, 'model__rf__n_estimators': 60}"
+Stacking Classifier,BayesSearchCV,95.63%,93.47%,93.53%,93.47%,93.49%,"OrderedDict({'model__final_estimator__C': 0.5822581501213088, 'model__rf__n_estimators': 50})"
+Stacking Classifier,Optuna,95.60%,93.53%,93.60%,93.53%,93.55%,"{'model__final_estimator__C': 75.53503645583187, 'model__rf__n_estimators': 52}"
+Voting Classifier,RandomizedSearchCV,95.54%,93.87%,93.98%,93.87%,93.90%,"{'model__lr__C': np.float64(2.5378155082656657), 'model__rf__n_estimators': 180}"
+Voting Classifier,GridSearchCV,95.56%,93.87%,93.98%,93.87%,93.90%,"{'model__lr__C': 10, 'model__rf__n_estimators': 200}"
+Voting Classifier,Hyperopt,95.60%,93.87%,93.98%,93.87%,93.90%,"{'model__lr__C': 45.59869692824304, 'model__rf__n_estimators': 185}"
+Voting Classifier,BayesSearchCV,95.57%,93.87%,93.98%,93.87%,93.90%,"OrderedDict({'model__lr__C': 22.364202820542708, 'model__rf__n_estimators': 182})"
+Voting Classifier,Optuna,95.57%,93.90%,94.01%,93.90%,93.93%,"{'model__lr__C': 95.35199732660284, 'model__rf__n_estimators': 172}"
+XGBoost,RandomizedSearchCV,96.71%,95.63%,96.09%,95.63%,95.68%,"{'model__colsample_bytree': np.float64(0.7468055921327309), 'model__learning_rate': np.float64(0.0403316977206044), 'model__max_depth': 5, 'model__n_estimators': 187, 'model__subsample': np.float64(0.8001125833417065)}"
+XGBoost,GridSearchCV,96.73%,95.67%,96.11%,95.67%,95.71%,"{'model__colsample_bytree': 0.7, 'model__learning_rate': 0.05, 'model__max_depth': 5, 'model__n_estimators': 200, 'model__subsample': 0.7}"
+XGBoost,Hyperopt,96.71%,95.67%,96.11%,95.67%,95.71%,"{'model__colsample_bytree': 0.8319432511525872, 'model__learning_rate': 0.03041953892776619, 'model__max_depth': 6, 'model__n_estimators': 201, 'model__subsample': 0.8764685671580127}"
+XGBoost,BayesSearchCV,96.70%,95.60%,96.06%,95.60%,95.65%,"OrderedDict({'model__colsample_bytree': 0.7682249386641542, 'model__learning_rate': 0.07037124808759301, 'model__max_depth': 5, 'model__n_estimators': 101, 'model__subsample': 0.9427498913034827})"
+XGBoost,Optuna,96.73%,95.67%,96.11%,95.67%,95.71%,"{'model__n_estimators': 193, 'model__max_depth': 5, 'model__learning_rate': 0.04863573225833345, 'model__subsample': 0.9405962474471042, 'model__colsample_bytree': 0.8562324092638964}"

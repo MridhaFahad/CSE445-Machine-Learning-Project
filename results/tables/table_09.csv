@@ -1,0 +1,10 @@
+﻿Model,Method,Trials,Epochs Searched
+BERT,"Manual Training, RandomizedSearchCV, GridSearchCV, SKOPT, Optuna, Hyperopt",3,2
+QWEN Baseline,Optuna,3,2
+QWEN + Human-Readable Serialization,Optuna,3,2
+QWEN + Feature Knowledge Augmentation,Optuna,3,2
+QWEN + Human-Readable + Knowledge,Optuna,3,2
+QWEN + Numeric Feature Knowledge,Optuna,3,2
+QWEN + Standard Terse Serialization,Optuna,3,2
+TinyLlama + Human-Readable Serialization,Optuna,3,2
+TinyLlama + Feature Knowledge Augmentation,Optuna,3,2

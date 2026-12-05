@@ -1,0 +1,10 @@
+Property,Value
+Rows,10000
+Columns including Id and target,13
+Predictive features excluding Id and target,11
+Numerical predictive features,1
+Categorical predictive features,10
+Missing values total,18861
+Duplicate full rows,0
+Class 0 count,3645
+Class 1 count,6355

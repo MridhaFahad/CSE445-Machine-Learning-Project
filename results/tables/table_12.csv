@@ -1,0 +1,5 @@
+﻿Author,Dataset,Network / Model,Accuracy,F1 Score
+Sangroula et al.,Survey-based (554 instances),XGBoost,91.89%,92.05%
+Ahmad et al.,Patient Data (999 instances),Random Forest,99.80%,99.60%
+Sindhu et al.,"Real-world Data (1,800 instances)",Extra Trees,98.65%,100%
+Proposed Work,"Baldness Dataset (10,000 instances)",BERT (Fine-Tuned),99.03%,99.04%

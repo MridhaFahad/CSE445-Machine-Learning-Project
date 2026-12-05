@@ -1,0 +1,25 @@
+# General environment; individual notebooks may require additional/version-pinned packages.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+openpyxl
+xgboost
+lightgbm
+catboost
+imbalanced-learn
+transformers
+datasets
+sentence-transformers
+accelerate
+peft
+bitsandbytes
+torch
+optuna
+hyperopt
+scikit-optimize
+shap
+lime
+gensim

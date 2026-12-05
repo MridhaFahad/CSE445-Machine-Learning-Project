@@ -1,0 +1,13 @@
+﻿Variant,Accuracy,Precision,Recall,F1 Score
+Full Features,99.03%,99.06%,99.03%,99.04%
+Without Genetics,74.17%,84.88%,74.17%,74.25%
+Without Hormonal Changes,87.87%,90.87%,87.87%,88.09%
+Without Medical Conditions,92.77%,93.95%,92.77%,92.87%
+Without Age,96.57%,96.59%,96.57%,96.55%
+Without Medications & Treatments,96.57%,96.85%,96.57%,96.60%
+Without Nutritional Deficiencies,99.03%,99.06%,99.03%,99.04%
+Without Stress,99.03%,99.06%,99.03%,99.04%
+Without Poor Hair Care Habits,99.03%,99.06%,99.03%,99.04%
+Without Environmental Factors,99.03%,99.06%,99.03%,99.04%
+Without Smoking,99.03%,99.06%,99.03%,99.04%
+Without Weight Loss,99.03%,99.06%,99.03%,99.04%

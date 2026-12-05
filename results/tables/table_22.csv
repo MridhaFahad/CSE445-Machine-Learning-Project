@@ -1,0 +1,7 @@
+﻿Metric,No Baldness,Baldness,Overall
+Precision,97.50%,99.95%,99.06%
+Recall,99.91%,98.53%,99.03%
+F1-score,98.69%,99.23%,99.04%
+Accuracy,—,—,99.03%
+Macro F1,—,—,98.96%
+Weighted F1,—,—,99.04%

@@ -1,0 +1,12 @@
+﻿Rank,Feature,Importance (Mean |SHAP|)
+1,Genetics,0.221035
+2,Hormonal Changes,0.218436
+3,Medical Conditions,0.112541
+4,Medications & Treatments,0.037229
+5,Age,0.032928
+6,Smoking,0.000136
+7,Poor Hair Care Habits,0.000106
+8,Environmental Factors,0.000038
+9,Stress,0.000026
+10,Nutritional Deficiencies,0.000007
+11,Weight Loss,0.000007

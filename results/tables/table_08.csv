@@ -1,0 +1,10 @@
+﻿Model,Time,Epochs,Total Params,Trainable Params (LoRA),Trainable %
+BERT (bert-base-uncased),4m 06s,2/2,~110M,"~110M (full fine-tune, no LoRA)",100%
+QWEN Baseline,37m 01s,2/2,"494,577,024","542,464",0.1097%
+QWEN + Human-Readable Serialization,37m 15s,2/2,"494,577,024","542,464",0.1097%
+QWEN + Feature Knowledge Augmentation,38m 51s,2/2,"494,577,024","542,464",0.1097%
+QWEN + Human-Readable + Knowledge,40m 41s,2/2,"494,577,024","542,464",0.1097%
+QWEN + Numeric Feature Knowledge,38m 37s,2/2,"494,577,024","542,464",0.1097%
+QWEN + Standard Terse Serialization,36m 52s,2/2,"494,577,024","542,464",0.1097%
+TinyLlama + Human-Readable — LoRA + Optuna,2h 53m 18s,2/2,"1,035,646,976","1,130,496",0.1091%
+TinyLlama + Feature Knowledge — LoRA + Optuna,3h 23m 09s,2/2,"1,035,646,976","1,130,496",0.1091%

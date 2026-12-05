@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the project report and repository."
+title: "From Tabular Data to Text: Comparing Machine Learning, BERT, and Lightweight LLMs for Baldness Prediction"
+authors:
+  - family-names: Hossain
+    given-names: "Mridha Fahad"
+  - family-names: Emon
+    given-names: "Md. Asif Iqbal"
+  - family-names: Shakib
+    given-names: Nazmus
+type: software

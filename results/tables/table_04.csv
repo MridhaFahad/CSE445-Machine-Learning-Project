@@ -1,0 +1,11 @@
+﻿Model,Accuracy,Precision,Recall,F1-score
+TF-IDF + Logistic Regression,97.70%,97.70%,97.70%,97.70%
+TF-IDF + SVM,98.70%,98.71%,98.70%,98.70%
+FastText + Random Forest,76.37%,76.01%,76.37%,76.09%
+SBERT + Logistic Regression,95.60%,95.59%,95.60%,95.59%
+SBERT + Random Forest,97.20%,97.21%,97.20%,97.19%
+SBERT + XGBoost,97.73%,97.73%,97.73%,97.73%
+SBERT + SVM,96.57%,96.59%,96.57%,96.55%
+BERT,99.03%,99.06%,99.03%,99.04%
+RoBERTa,96.57%,96.59%,96.57%,96.55%
+DeBERTa,36.47%,13.30%,36.47%,19.49%

@@ -1,0 +1,9 @@
+﻿Item,Recorded Value
+Total records,"10,000"
+Predictive features,11
+Numerical features,1 (Age)
+Categorical features,10
+Training samples,"7,000"
+Testing samples,"3,000"
+Training class 0 / 1,"2,551 / 4,449"
+Testing class 0 / 1,"1,094 / 1,906"

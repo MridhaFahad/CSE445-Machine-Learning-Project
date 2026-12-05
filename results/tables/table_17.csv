@@ -1,0 +1,7 @@
+﻿Feature Selection,Accuracy,Precision,Recall,F1 Score
+Top 3 Features,94.27%,94.30%,94.27%,94.28%
+Top 5 Features,99.03%,99.06%,99.03%,99.04%
+Top 6 Features,99.03%,99.06%,99.03%,99.04%
+Top 8 Features,99.03%,99.06%,99.03%,99.04%
+Top 10 Features,99.03%,99.06%,99.03%,99.04%
+Top 11 Features,99.70%,99.70%,99.70%,99.70%

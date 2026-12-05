@@ -1,0 +1,7 @@
+# Abstract
+
+Hair loss remains a major problem in people’s lives, and early detection is important for effective treatment. This study compares traditional machine-learning models with natural language processing (NLP), lightweight large language models (LLMs), and pretrained tabular foundation models for baldness prediction. A public structured dataset containing 10,000 instances was used. After removing the administrative identifier (`Id`), the dataset contains 11 predictive features: genetics, hormonal changes, medical conditions, medications and treatments, nutritional deficiencies, stress, age, poor hair-care habits, environmental factors, smoking, and weight loss. `Baldness` is the binary target.
+
+The experiments include 17 baseline machine-learning classifiers, five hyperparameter-optimization techniques, serialized-text NLP approaches, Qwen2.5-0.5B-Instruct and TinyLlama LLM pipelines, and tabular foundation-model pipelines including iLTM, StablePFN, TabICLv2, and CARTE. The report identifies BERT as the best model in its main comparison, with 99.03% accuracy and a 99.04% F1-score using a 70:30 train-test split. An ablation study using a leave-one-feature-out approach examines the contribution of individual features. The study compares structured-data and text-based representations and uses explainability methods to help interpret model predictions.
+
+**Keywords:** Ablation study, data preprocessing, explainable AI, large language models, machine learning, natural language processing.

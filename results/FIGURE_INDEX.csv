@@ -1,0 +1,21 @@
+﻿File,Source,Notes
+figure_01a_age_vs_baldness_scatter.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_01b_age_vs_baldness_by_smoking.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_02a_age_kde.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_02b_age_kde_by_baldness.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_03a_age_histogram.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_03b_age_histogram_by_baldness.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_04_id_boxplot.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_05_age_boxplot.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_06_baldness_boxplot.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_07_age_smoking_swarmplot.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_08_age_smoking_stripplot.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_09_age_smoking_violinplot.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_10_pearson_correlation_matrix.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_11_proposed_system_architecture.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_12_bert_training_validation_loss.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_13_bert_validation_metrics.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_14_bert_confusion_matrix.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_15_shap_global_importance.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_16_shap_beeswarm.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.
+figure_17_lime_local_explanation.png,Extracted from CSE445_Report.pdf,PNG image extracted from the supplied report PDF; figure numbering is shown in the filename.

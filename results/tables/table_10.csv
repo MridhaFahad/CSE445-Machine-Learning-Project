@@ -1,0 +1,10 @@
+﻿Model,Best LR,Epochs,Time
+BERT (bert-base-uncased),1.70 × 10^-5,2,4m 06s
+QWEN Baseline,2 × 10^-5,2,37m 01s
+QWEN + Human-Readable,2 × 10^-5,2,37m 15s
+QWEN + Feature Knowledge,2 × 10^-5,2,38m 51s
+QWEN + Human-Readable + Knowledge,2 × 10^-5,2,40m 41s
+QWEN + Numeric Feature Knowledge,2 × 10^-5,2,38m 37s
+QWEN + Standard Terse,2 × 10^-5,2,36m 52s
+TinyLlama + Human-Readable,1.76 × 10^-5,2,2h 53m 18s (full search)
+TinyLlama + Feature Knowledge,1.83 × 10^-5,2,3h 23m 09s (full search)

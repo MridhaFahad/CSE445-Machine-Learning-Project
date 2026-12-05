@@ -1,0 +1,9 @@
+﻿Model ID,Model Name,Base LLM,Training Method,Accuracy,Precision,Recall,F1 Score
+LLM 1,Qwen Baseline,Qwen/Qwen2.5-0.5B-Instruct,Optuna,98.10%,98.53%,98.48%,98.50%
+LLM 2,Qwen + Human-Readable Serialization,Qwen/Qwen2.5-0.5B-Instruct,Optuna,98.00%,98.01%,98.42%,98.21%
+LLM 3,Qwen + Feature Knowledge Augmentation,Qwen/Qwen2.5-0.5B-Instruct,Optuna,98.20%,98.38%,98.79%,98.59%
+LLM 4,Qwen + Human-Readable + Knowledge,Qwen/Qwen2.5-0.5B-Instruct,Optuna,94.33%,95.59%,95.49%,95.54%
+LLM 5,Qwen + Numeric Feature Knowledge,Qwen/Qwen2.5-0.5B-Instruct,Optuna,96.90%,96.13%,99.11%,97.60%
+LLM 6,Qwen + Standard Terse Serialization,Qwen/Qwen2.5-0.5B-Instruct,Optuna,98.03%,98.53%,97.95%,98.24%
+LLM 7,TinyLlama + Human-Readable Serialization,TinyLlama/TinyLlama-1.1B-Chat-v1.0,Optuna,98.64%,99.00%,98.44%,98.72%
+LLM 8,TinyLlama + Feature Knowledge Augmentation,TinyLlama/TinyLlama-1.1B-Chat-v1.0,Optuna,98.21%,97.48%,99.78%,98.61%

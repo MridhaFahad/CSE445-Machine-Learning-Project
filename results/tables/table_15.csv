@@ -1,0 +1,5 @@
+﻿Augmentation Technique,Accuracy,Precision,Recall,F1-Score
+None (Baseline),95.57%,99.66%,93.34%,96.40%
+Random Oversampling,95.53%,99.72%,93.23%,96.37%
+SMOTE,95.60%,99.83%,93.23%,96.42%
+ADASYN,95.57%,99.78%,93.23%,96.39%
