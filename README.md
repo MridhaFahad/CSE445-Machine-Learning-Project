@@ -4,7 +4,7 @@ Research code and supporting results for comparing traditional machine learning,
 
 ## Abstract
 
-Read the study abstract in [`docs/ABSTRACT.md`](docs/ABSTRACT.md).
+This study compares conventional machine learning, natural language processing (NLP), lightweight large language models (LLMs), and tabular foundation models for binary baldness classification. The primary Kaggle dataset contains 10,000 records and 11 predictors. Structured inputs are compared with serialized text and knowledge-augmented representations using a 70:30 train--test split. Among the main reported model comparisons, BERT achieves 99.03\% accuracy and 99.04\% weighted F1, compared with 98.70\% accuracy for TF-IDF with SVM and 98.25\% for TabICLv2. Feature ablation and SHAP identify strong dependence on genetics and hormonal changes. BERT achieves 82.41\% accuracy when separately trained and tested on a second dataset of 716 records. Dataset provenance, evaluation independence and inconsistent experimental outputs remain limitations; these results are exploratory and do not establish clinical validity.
 
 ## Dataset
 
@@ -75,8 +75,16 @@ The table-to-code map records cases where an exact original implementation was n
 - Avoid data leakage: fit imputation, scaling, and encoding steps on training data only; apply augmentation to training data only; keep test data untouched until final evaluation.
 - High predictive performance on this dataset does not establish clinical validity or prove that any feature causes hair loss. This is an academic prediction study, not a medical diagnostic tool.
 
+
+**##Acknowledgement:******
+We would like to express our sincere gratitude to **Dr. Riasat Khan,** our instructor for the CSE 445: Machine Learning course at North South University, for his valuable guidance, continuous support, and encouragement throughout this course and project.
+We run all the experiment on Kaggle and Colab T4 gpu.
+
 ## Contributors
 
 - Mridha Fahad Hossain
 - Md. Asif Iqbal Emon
 - Nazmus Shakib
+
+
+
